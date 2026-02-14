@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For My Love</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="heart-bg"></div>
+
+      <header id="main-header">
+        <h1 class="title">Happy Valentine's Day!</h1>
+        <p class="subtitle">To the one who makes my heart beat faster...</p>
+      </header>
+
+      <div id="interaction-area">
+        <button id="surprise-btn" class="pulse-button">
+          Click for a Surprise 💖
+        </button>
+      </div>
+
+      <div id="content-area" class="hidden">
+        <div class="timer-container">
+            <h3>We've been in love for</h3>
+            <div id="timer">
+                <div class="time-box"><span id="days">0</span> Days</div>
+                <div class="time-box"><span id="hours">0</span> Hours</div>
+                <div class="time-box"><span id="minutes">0</span> Mins</div>
+                <div class="time-box"><span id="seconds">0</span> Secs</div>
+            </div>
+            <p id="start-date">Since September 11, 2023</p>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>My Dearest,</h2>
+            <p id="typed-message"></p>
+            <p class="signature">Forever yours,<br />Me</p>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <h3>Our Memories</h3>
+          <div class="photo-grid">
+            <div class="photo-item"><img src="image/photo1.png" alt="Our Memory 1" data-caption="The day we met, my life changed forever."></div>
+            <div class="photo-item"><img src="image/photo2.png" alt="Our Memory 2" data-caption="Laughing with you is my favorite thing to do."></div>
+            <div class="photo-item"><img src="image/photo3.png" alt="Our Memory 3" data-caption="Adventures are better when we're together."></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="lightbox" class="lightbox hidden">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+    </div>
+
+    <!-- Love Quiz Modal -->
+    <div id="quiz-modal" class="modal">
+        <div class="modal-content">
+            <h2>Love Quiz! 🧩</h2>
+            <p>Answer 3 questions to unlock the surprise!</p>
+            
+            <div class="question-container">
+                <p id="question-text"></p>
+                <div id="options-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <button id="music-toggle" class="music-btn">🎵 Play Music</button>
+    <audio id="bg-music" loop>
+        <source src="love_song.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="confetti-canvas"></canvas>
+    <script src="script.js"></script>
+  </body>
+</html>
